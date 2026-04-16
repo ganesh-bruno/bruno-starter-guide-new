@@ -5,7 +5,14 @@ info:
 
 http:
   method: POST
-  url: https://echo.usebruno.com
+  url: "{{baseURL}}"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Bruno",
+        "msg": "I love opensource devtools"
+      }
   auth: inherit
 
 runtime:

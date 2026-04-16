@@ -11,6 +11,14 @@ http:
     username: usebruno
     password: "1234"
 
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("res 200", function(){
+          expect(res.body.user).to.eql("usebruno")
+        })
+
 settings:
   encodeUrl: true
   timeout: 0
